@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="pl">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    <title>Hello World!</title>
+    <link rel="stylesheet" href="style.css" />
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  </head>
+
+  <body>
+
+    <button type="button" class="btn btn-primary m-5" data-bs-toggle="modal" data-bs-target="#exampleModal">Uruchom modal</button>
+
+    <div class="modal fade" id="exampleModal" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+
+        <div class="modal-dialog">
+            <div class="modal-content">
+
+                <div class="modal-header">
+                    <h5 class="modal-title " id="exampleModalLabel">Tytuł Modala</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+
+                <div class="modal-body">
+                    "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum."
+                </div>
+
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Zamknij</button>
+                    <button type="button" class="btn btn-success">Zapisz zmiany</button>
+
+                </div>
+
+            </div>
+        </div>
+
+    </div>
+
+
+  
+        <header class="bg-primary text-white text-center mb-4 py-5 mt-5">
+            <div class="container">
+                <h1 class="fw-light">Nasze Produkty</h1>
+                <p class="lead">Tylko u nas!</p>
+            </div>
+        </header>
+
+        <div class=" container">
+            <div class="row">
+
+                <div class="col-lg-4 col-md-6 mb-4">
+                    <div class="card h-100">
+                        <img src="MM428L-1.webp" class="card-img-top" alt="">
+                        <div class="card-body">
+                            <h5 class="card-title">Telefon 1</h5>
+                            <p class="card-text">To jest bardzo dobry telefon</p>
+                        </div>
+                        <div class="card-footer">
+                            <button class="btn btn-primary"  data-bs-toggle="modal" data-bs-target="#produkt1">Zobacz więcej</button>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
+
+<div class="modal fade" id="produkt1" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+
+        <div class="modal-dialog">
+            <div class="modal-content">
+
+                <div class="modal-header">
+                    <h5 class="modal-title " id="exampleModalLabel">Tytuł Modala</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+
+                <div class="modal-body">
+                    <img src="MM428L-1.webp" class="img-fluid mb-3" alt="">
+                    "Telefon Samsung Galaxy A55 to nowoczesny smartfon o eleganckim wyglądzie i dużym, wyraźnym ekranie. Posiada dobry aparat, wydajny procesor oraz pojemną baterię, która pozwala korzystać z telefonu przez cały dzień. Idealnie sprawdzi się do robienia zdjęć, przeglądania internetu, oglądania filmów i codziennego użytkowania."
+                </div>
+
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Zamknij</button>
+                    <button type="button" class="btn btn-primary">Dodaj do Koszyka</button>
+
+                </div>
+
+            </div>
+        </div>
+
+    </div>
+        
+
+
+
+
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  </body>
+  
+</html>
